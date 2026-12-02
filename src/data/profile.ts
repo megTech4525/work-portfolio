@@ -85,7 +85,7 @@ export const profile = {
     {
       role: "Independent Software Engineer",
       company: "Private clients",
-      period: "Ongoing",
+      period: "2022 — Present",
       summary:
         "Design and build software for companies, startups and individuals under confidentiality agreements. Client names and projects can't be listed publicly.",
       highlights: [
