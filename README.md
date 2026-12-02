@@ -25,6 +25,11 @@ Messages are sent to Gmail via Nodemailer. Copy `.env.local.example` to `.env.lo
 - `GMAIL_APP_PASSWORD`: a Google App Password (https://myaccount.google.com/apppasswords)
 - `CONTACT_TO`: where messages are delivered
 
-## Deploy (Render)
+## Deploy (Vercel)
 
-The repo includes `render.yaml`. On Render choose **New → Blueprint**, select this repo, and fill in the three environment variables above when prompted. Set `siteUrl` in `profile.ts` to your live URL so the SEO / Open Graph tags are correct.
+1. On https://vercel.com, sign in with GitHub and click **Add New → Project**.
+2. Import this repository. Vercel detects Next.js automatically.
+3. Under **Environment Variables**, add `GMAIL_USER`, `GMAIL_APP_PASSWORD` and `CONTACT_TO`.
+4. Click **Deploy**. Every push to `main` redeploys automatically.
+
+Set `siteUrl` in `profile.ts` to your live URL so the SEO / Open Graph tags are correct.
