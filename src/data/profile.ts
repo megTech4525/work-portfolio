@@ -27,7 +27,7 @@ export const profile = {
   location: "Nigeria",
   email: "chrisebube18@gmail.com",
   resumeUrl: "", // TODO: drop resume.pdf into /public and set to "/resume.pdf"
-  siteUrl: "https://yourdomain.com", // TODO: used for SEO / Open Graph
+  siteUrl: "https://work-portfolio-five-psi.vercel.app",
   available: true,
   availability: "Open to senior engineering & technical leadership roles",
 

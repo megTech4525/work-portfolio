@@ -18,9 +18,6 @@ function rateLimited(ip: string) {
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-const escapeHtml = (s: string) =>
-  s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
-
 export async function POST(req: Request) {
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local";
   if (rateLimited(ip)) {
@@ -68,20 +65,15 @@ export async function POST(req: Request) {
   const transporter = nodemailer.createTransport({ service: "gmail", auth: { user, pass } });
 
   try {
+    // Plain-text only, personal-looking subject, no links or marketing-style HTML.
+    // When you hit Reply, the quoted text then looks like a normal conversation,
+    // which keeps your replies out of the recipient's spam folder.
     await transporter.sendMail({
-      from: `"Portfolio contact" <${user}>`,
+      from: { name: profile.name, address: user },
       to,
-      replyTo: `"${name.replace(/"/g, "")}" <${email}>`,
-      subject: `New message from ${name} via your portfolio`,
-      text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
-      html: `
-        <div style="font-family:system-ui,sans-serif;max-width:560px">
-          <h2 style="margin:0 0 12px">New portfolio message</h2>
-          <p style="margin:0 0 4px"><strong>Name:</strong> ${escapeHtml(name)}</p>
-          <p style="margin:0 0 16px"><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
-          <div style="padding:16px;background:#f4f5f7;border-radius:8px;white-space:pre-wrap">${escapeHtml(message)}</div>
-          <p style="color:#888;font-size:12px;margin-top:16px">Hit reply to answer ${escapeHtml(name)} directly.</p>
-        </div>`,
+      replyTo: { name: name.replace(/["<>]/g, ""), address: email },
+      subject: `Portfolio enquiry from ${name.replace(/[\r\n]+/g, " ")}`,
+      text: `${message}\n\n--\n${name}\n${email}`,
     });
     return Response.json({ ok: true });
   } catch (err) {
