@@ -33,11 +33,11 @@ export const profile = {
 
   headline: "I build fast, reliable products — from the Go backend to the pixel.",
   intro:
-    "CTO at Kralis.app. I design backend systems in Go, build product interfaces with React and Next.js, and model data in PostgreSQL. I care about simple architecture, measurable performance, and shipping.",
+    "CTO at Kralis.app, a school management platform used by 60+ schools. I design backend systems in Go, build product interfaces with React and Next.js, and model data in PostgreSQL. I care about simple architecture, measurable performance, and shipping.",
 
   about: [
     "I've spent the last five years building for the web with React, Next.js and PostgreSQL, and the last three writing production Go. That mix means I'm comfortable owning a feature end to end: the schema, the API, and the interface people actually touch.",
-    "As CTO at Kralis.app I set technical direction, make architecture calls, and help the team ship quickly without piling up debt. Alongside that, I work as a frontend developer at Zempaa, where I keep a sharp eye on UI detail and performance.",
+    "As CTO at Kralis.app I lead the engineering behind a school platform that brings results, tests, learning, live classes, attendance, fees and parent communication into one workspace for 14,000+ students. Alongside that, I work as a frontend developer at Zempaa, an e-commerce platform, where I keep a sharp eye on UI detail and performance.",
     "I like small, well-understood systems, typed boundaries between services, and databases that are designed rather than accumulated.",
   ],
 
@@ -59,12 +59,12 @@ export const profile = {
       url: "https://kralis.app",
       period: "2023 — Present",
       summary:
-        "Own the technical vision, architecture and engineering execution for the Kralis platform.",
+        "Lead technology for Kralis, a smart school-management platform by Netrobase used by schools to run results, tests, learning, attendance, fees and communication in one place.",
       highlights: [
-        // TODO: replace with concrete outcomes (numbers help a lot)
-        "Designed the platform architecture: Go services backed by PostgreSQL, with a Next.js frontend.",
-        "Lead engineering priorities, code review standards and release process.",
-        "Partner with product and leadership to turn roadmap goals into shippable technical plans.",
+        "Scaled the platform to 60+ active schools, 14,000+ students and 700+ teaching staff.",
+        "Shipped the Android and iOS apps, AI-generated CBT tests and AI-assisted LMS course creation.",
+        "Delivered live video classrooms with recordings, screen sharing and persistent collaborative whiteboards, plus geofenced attendance.",
+        "Integrated online fee payments and the Klapp school-communication platform; own architecture, code review and release process.",
       ],
       stack: ["Go", "Python", "Next.js", "React", "PostgreSQL", "TypeScript"],
     },
@@ -73,9 +73,8 @@ export const profile = {
       company: "Zempaa",
       period: "2024 — Present",
       summary:
-        "Built and maintained customer-facing interfaces with React and Next.js.",
+        "Build and maintain the customer-facing shopping experience for Zempaa (\"Shop Now. Spend Less.\"), an e-commerce platform, with React and Next.js.",
       highlights: [
-        // TODO: replace with concrete outcomes
         "Shipped responsive, accessible UI features from design to production.",
         "Built reusable components to keep the product consistent and fast to extend.",
         "Worked closely with backend engineers on API contracts and data flow.",
@@ -108,8 +107,8 @@ export const profile = {
     {
       name: "Kralis.app",
       description:
-        "The platform I lead as CTO. TODO: one or two sentences on what it does and who it serves.",
-      stack: ["Go", "Next.js", "PostgreSQL"],
+        "Smart school-management platform I lead as CTO: results and report cards, AI-powered CBT, an LMS, live video classrooms with whiteboards, geofenced attendance, fee payments and parent communication. Used by 60+ schools and 14,000+ students, on web, Android and iOS.",
+      stack: ["Go", "Next.js", "PostgreSQL", "AI", "Mobile"],
       url: "https://kralis.app",
     },
     // ── Frontend / full-stack projects (live demos) ──
