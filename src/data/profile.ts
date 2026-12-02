@@ -33,11 +33,12 @@ export const profile = {
 
   headline: "I build fast, reliable products — from the Go backend to the pixel.",
   intro:
-    "CTO at Kralis.app, a school management platform used by 60+ schools. I design backend systems in Go, build product interfaces with React and Next.js, and model data in PostgreSQL. I care about simple architecture, measurable performance, and shipping.",
+    "CTO at Kralis.app, a school management platform used by 60+ schools. I design backend systems in Go, build product interfaces with React and Next.js, and model data in PostgreSQL. I also deliver private, confidential projects for companies and founders. I care about simple architecture, measurable performance, and shipping.",
 
   about: [
     "I've spent the last five years building for the web with React, Next.js and PostgreSQL, and the last three writing production Go. That mix means I'm comfortable owning a feature end to end: the schema, the API, and the interface people actually touch.",
     "As CTO at Kralis.app I lead the engineering behind a school platform that brings results, tests, learning, live classes, attendance, fees and parent communication into one workspace for 14,000+ students. Alongside that, I work as a frontend developer at Zempaa, an e-commerce platform, where I keep a sharp eye on UI detail and performance.",
+    "Beyond my full-time roles, I've built and shipped a range of private projects for companies, startups and individual clients across different industries — from backend services and APIs to complete web products. Most are under confidentiality agreements, so they don't appear here, but I'm happy to talk through the work and the engineering behind it.",
     "I like small, well-understood systems, typed boundaries between services, and databases that are designed rather than accumulated.",
   ],
 
@@ -81,7 +82,20 @@ export const profile = {
       ],
       stack: ["React", "Next.js", "TypeScript", "CSS"],
     },
-    // TODO: add earlier roles here (the "etc.")
+    {
+      role: "Independent Software Engineer",
+      company: "Private clients",
+      period: "Ongoing",
+      summary:
+        "Design and build software for companies, startups and individuals under confidentiality agreements. Client names and projects can't be listed publicly.",
+      highlights: [
+        "Deliver end-to-end products: requirements, architecture, backend, frontend, deployment and handover.",
+        "Build Go and Node.js APIs and services backed by PostgreSQL, with React and Next.js frontends.",
+        "Work directly with founders and stakeholders to scope work, set milestones and ship on time.",
+        "Treat security, performance and maintainability as part of every delivery, not an afterthought.",
+      ],
+      stack: ["Go", "Python", "Next.js", "React", "PostgreSQL", "TypeScript"],
+    },
   ] satisfies Experience[],
 
   skills: [
