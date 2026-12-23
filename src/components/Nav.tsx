@@ -10,18 +10,13 @@ const links = [
 ];
 
 export function Nav() {
-  const initials = profile.name
-    .split(" ")
-    .map((w) => w[0])
-    .join("")
-    .slice(0, 2)
-    .toUpperCase();
-
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <a href="#top" className="nav-logo" aria-label="Back to top">
-          <span className="mono">{initials}</span>
+        <a href="#top" className="brand" aria-label="MegTech, back to top">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.png" alt="" width={84} height={40} className="brand-mark" />
+          <span className="brand-name">Meg<span>Tech</span></span>
         </a>
         <nav aria-label="Primary">
           <ul className="nav-links">
