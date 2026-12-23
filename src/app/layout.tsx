@@ -6,10 +6,10 @@ const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!==
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),
-  title: `${profile.name} — ${profile.title}`,
+  title: "MegTech",
   description: profile.intro,
   openGraph: {
-    title: `${profile.name} — ${profile.title}`,
+    title: "MegTech",
     description: profile.intro,
     url: profile.siteUrl,
     type: "website",
